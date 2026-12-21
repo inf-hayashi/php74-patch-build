@@ -1,0 +1,196 @@
+name: Build PHP 7.4.33 + PHP2Shell patch (Windows)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.variant }} ${{ matrix.arch }} nts
+    runs-on: windows-2022
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { variant: patched, arch: x64 }
+          - { variant: patched, arch: x86 }
+          - { variant: vanilla, arch: x64 }   # 比較用（パッチなし）
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      TAG: ${{ matrix.variant }}-${{ matrix.arch }}
+      REPORT_DIR: ${{ github.workspace }}\report
+    steps:
+      - name: Checkout helper scripts
+        uses: actions/checkout@v4
+        with:
+          path: _ci
+
+      - name: Prepare report folder
+        run: New-Item -ItemType Directory -Force $env:REPORT_DIR | Out-Null
+
+      - name: Check that PHP 7.4 (vc15) dependency libraries can still be downloaded
+        id: deps
+        run: |
+          $log = Join-Path $env:REPORT_DIR "deps-$env:TAG.txt"
+          $base = 'https://downloads.php.net/~windows/php-sdk/deps'
+          $arch = '${{ matrix.arch }}'
+          $seriesUrl = "$base/series/packages-7.4-vc15-$arch-staging.txt"
+          $series = (Invoke-WebRequest -UseBasicParsing $seriesUrl).Content -split "[\r\n]+" | Where-Object { $_.Trim() }
+          $lines = @("series: $seriesUrl -> $($series.Count) packages")
+          $ng = 0
+          foreach ($p in $series) {
+            try {
+              $f = Join-Path $env:RUNNER_TEMP $p
+              Invoke-WebRequest -UseBasicParsing "$base/vc15/$arch/$p" -OutFile $f
+              $lines += ("{0,-45} OK {1:N0} bytes" -f $p, (Get-Item $f).Length)
+              Remove-Item $f
+            } catch {
+              $ng++
+              $lines += ("{0,-45} FAILED {1}" -f $p, $_.Exception.Message)
+            }
+          }
+          $lines += "failed: $ng"
+          $lines | Set-Content $log
+          Get-Content $log
+          if ($ng -gt 0) { throw "$ng dependency packages could not be downloaded" }
+
+      - name: Get PHP 7.4.33 source (and apply the official patch)
+        id: source
+        run: |
+          git clone --quiet --depth 1 --branch php-7.4.33 https://github.com/php/php-src.git src
+          Set-Location src
+          if ('${{ matrix.variant }}' -eq 'patched') {
+            git fetch --quiet --depth 2 origin PHP-7.4-CVE-2026-109618-109619
+            git -c user.name=ci -c user.email=ci@localhost cherry-pick FETCH_HEAD
+            if ($LASTEXITCODE -ne 0) { throw 'patch did not apply' }
+          }
+          git log --oneline -2 | Tee-Object (Join-Path $env:REPORT_DIR "source-$env:TAG.txt")
+
+      - name: Build with the official php-windows-builder (PGO training disabled)
+        id: build
+        working-directory: src
+        run: |
+          $log = Join-Path $env:REPORT_DIR "build-$env:TAG.log"
+          $pwb = Join-Path $env:RUNNER_TEMP 'pwb'
+          git clone --quiet --depth 1 --branch v1 https://github.com/php/php-windows-builder.git $pwb
+          $m = Join-Path $pwb 'php\BuildPhp'
+          # 公式ビルドと同じ構成。ただしPGO（性能最適化のための学習実行）だけ外して時間と外部依存を減らす
+          $cfg = Join-Path $m 'config\vc15\${{ matrix.arch }}\config.nts.bat'
+          (Get-Content $cfg -Raw) -replace ' "--enable-pgi"', '' | Set-Content $cfg -NoNewline
+          Copy-Item ..\_ci\ci\task-nts.bat (Join-Path $m 'runner\task-nts.bat') -Force
+          "config: $(Get-Content $cfg -Raw)" | Set-Content $log
+          Import-Module $m -Force
+          try {
+            Invoke-PhpBuild -Arch '${{ matrix.arch }}' -Ts nts *>&1 | Tee-Object -FilePath $log -Append
+          } finally {
+            Get-ChildItem artifacts -ErrorAction SilentlyContinue | Format-Table Name, Length | Out-String | Add-Content $log
+          }
+          if (-not (Get-ChildItem artifacts -Filter 'php-7.4.33*.zip' -ErrorAction SilentlyContinue)) { throw 'no build output' }
+
+      - name: Smoke tests (version, extensions, php-cgi, upload, memory limit)
+        id: smoke
+        working-directory: src
+        run: |
+          $out = Join-Path $env:REPORT_DIR "smoke-$env:TAG.txt"
+          $zip = Get-ChildItem artifacts -Filter 'php-7.4.33*.zip' | Where-Object { $_.Name -notmatch 'debug|devel|test|src' } | Select-Object -First 1
+          $php = 'C:\php74'
+          Expand-Archive $zip.FullName -DestinationPath $php -Force
+          @(
+            "extension_dir=""$php\ext""",
+            'extension=mbstring', 'extension=intl', 'extension=openssl', 'extension=curl',
+            'extension=fileinfo', 'extension=gd2', 'extension=pdo_odbc', 'extension=soap'
+          ) | Set-Content "$php\php.ini"
+          & {
+            "package: $($zip.Name)"
+            & "$php\php.exe" -v
+            & "$php\php-cgi.exe" -v
+            "--- loaded modules (with php.ini)"
+            & "$php\php.exe" -c "$php\php.ini" -m 2>&1
+            & "$php\php.exe" -c "$php\php.ini" -r 'echo "intl ICU: ", INTL_ICU_VERSION, PHP_EOL, "OpenSSL: ", OPENSSL_VERSION_TEXT, PHP_EOL;' 2>&1
+          } | Tee-Object -FilePath $out
+          ..\_ci\ci\cgi-tests.ps1 -Php $php -Variant $env:TAG -ReportDir $env:REPORT_DIR
+
+      - name: Try loading the SQL Server / WinCache extensions built for official PHP 7.4 (reference only)
+        id: pecl
+        continue-on-error: true
+        working-directory: src
+        run: ..\_ci\ci\pecl-load-test.ps1 -Php 'C:\php74' -Arch '${{ matrix.arch }}' *>&1 | Tee-Object -FilePath (Join-Path $env:REPORT_DIR "pecl-$env:TAG.txt")
+
+      - name: Run PHP test suites (Zend, tests, ext/session)
+        id: tests
+        working-directory: src
+        run: |
+          $php = 'C:\php74'
+          $env:TEST_PHP_EXECUTABLE = "$php\php.exe"
+          $env:TEST_PHP_CGI_EXECUTABLE = "$php\php-cgi.exe"
+          $env:NO_INTERACTION = '1'; $env:SKIP_SLOW_TESTS = '1'; $env:SKIP_IO_CAPTURE_TESTS = '1'; $env:REPORT_EXIT_STATUS = '0'
+          $sum = Join-Path $env:REPORT_DIR "tests-$env:TAG.txt"
+          & "$php\php.exe" -n run-tests.php -j4 -q -n -s $sum Zend/tests tests ext/session/tests *> (Join-Path $env:RUNNER_TEMP 'tests-console.log')
+          Select-String -Path $sum -Pattern '^(Number of tests|Tests skipped|Tests failed|Expected fail|Tests passed)'
+
+      - name: Write job status
+        if: always()
+        run: |
+          @(
+            "job: $env:TAG",
+            "deps:   ${{ steps.deps.outcome }}",
+            "source: ${{ steps.source.outcome }}",
+            "build:  ${{ steps.build.outcome }}",
+            "smoke:  ${{ steps.smoke.outcome }}",
+            "pecl:   ${{ steps.pecl.outcome }}",
+            "tests:  ${{ steps.tests.outcome }}"
+          ) | Set-Content (Join-Path $env:REPORT_DIR "status-$env:TAG.txt")
+          $b = Join-Path $env:REPORT_DIR "build-$env:TAG.log"
+          if (Test-Path $b) { Get-Content $b -Tail 400 | Set-Content (Join-Path $env:REPORT_DIR "build-tail-$env:TAG.txt") }
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-${{ matrix.variant }}-${{ matrix.arch }}
+          path: report/
+          if-no-files-found: warn
+
+      - name: Upload built PHP packages
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: php-7.4.33-${{ matrix.variant }}-${{ matrix.arch }}-nts
+          path: src/artifacts/*.zip
+
+  report:
+    name: Publish results to the "results" branch
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: report-*
+          path: report
+      - name: Commit results
+        run: |
+          cd report
+          {
+            echo "# Results of run ${{ github.run_id }} (attempt ${{ github.run_attempt }})"
+            echo "commit: ${{ github.sha }}"
+            echo
+            for f in */status-*.txt; do echo '```'; cat "$f"; echo '```'; done
+          } > SUMMARY.md
+          # 大きいビルドログ全体は除き、末尾400行だけを残す
+          find . -name 'build-*.log' -delete
+          git init -q -b results
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -A
+          git commit -q -m "results of run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" results:results
