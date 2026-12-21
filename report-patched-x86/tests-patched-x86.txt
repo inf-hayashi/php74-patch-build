@@ -1,0 +1,1759 @@
+
+=====================================================================
+EXPECTED FAILED TEST SUMMARY
+---------------------------------------------------------------------
+Inconsistencies when accessing protected members [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\access_modifiers_008.phpt]  XFAIL REASON: Discussion: http://marc.info/?l=php-internals&m=120221184420957&w=2
+Inconsistencies when accessing protected members - 2 [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\access_modifiers_009.phpt]  XFAIL REASON: Discussion: http://marc.info/?l=php-internals&m=120221184420957&w=2
+Bug #48770 (call_user_func_array() fails to call parent from inheriting class) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48770.phpt]  XFAIL REASON: See Bug #48770
+Bug #48770 (call_user_func_array() fails to call parent from inheriting class) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48770_2.phpt]  XFAIL REASON: See Bug #48770
+Bug #48770 (call_user_func_array() fails to call parent from inheriting class) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48770_3.phpt]  XFAIL REASON: See Bug #48770
+Initial value of static var in method depends on the include time of the class definition [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\method_static_var.phpt]  XFAIL REASON: Maybe not a bug
+updateTimestamp never called when session data is empty [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\bug71162.phpt]  XFAIL REASON: Current session module is designed to write empty session always. In addition, current session module only supports SessionHandlerInterface only from PHP 7.0.
+Bug #73529 session_decode() silently fails on wrong input [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\bug73529.phpt]  XFAIL REASON: session_decode() does not return proper status.
+=====================================================================
+
+=====================================================================
+FAILED TEST SUMMARY
+---------------------------------------------------------------------
+Bug #35655 (whitespace following end of heredoc is lost) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug35655.phpt]
+Bug #48930 (__COMPILER_HALT_OFFSET__ incorrect in PHP>=5.3) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48930.phpt]
+Bug #76439: Don't always strip leading whitespace from heredoc T_ENCAPSED_AND_WHITESPACE tokens [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug76439.phpt]
+Flexible heredoc syntax complex test 1: interpolated nested heredocs
+with different delimiter names [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test1.phpt]
+Flexible heredoc syntax complex test 2: interpolated nested heredocs
+with the same delimiter name [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test2.phpt]
+Flexible heredoc syntax complex test 3: interpolated nested heredocs
+with the same delimiter name with different levels of indentation [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test3.phpt]
+Flexible heredoc syntax complex test 4: interpolated variable with
+the same delimiter name as the heredoc [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test4.phpt]
+Flexible heredoc/nowdoc syntax [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-nowdoc.phpt]
+Heredoc with double quotes and wrong prefix [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\heredoc_013.phpt]
+Test whitespace following end of nowdoc [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_013.phpt]
+Highlighting empty nowdoc [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_014.phpt]
+Test nowdoc and line numbering [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_015.phpt]
+Bug #37276 (problems witch $_POST array) [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\021.phpt]
+enable_post_data_reading: rfc1867 [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_02.phpt]
+enable_post_data_reading: using multiple input streams [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_05.phpt]
+enable_post_data_reading: using multiple input streams (more than 8k data) [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_06.phpt]
+enable_post_data_reading: seeking in php://input [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_07.phpt]
+session rfc1867 [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867.phpt]
+session rfc1867 [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_inter.phpt]
+Bug #45392 (ob_start()/ob_end_clean() and memory_limit) [D:\a\php74-patch-build\php74-patch-build\src\tests\lang\bug45392.phpt]
+session rfc1867 sid cookie [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_cookie.phpt]
+session rfc1867 sid get [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_get.phpt]
+session rfc1867 sid get 2 [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_get_2.phpt]
+session rfc1867 sid cookie [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_invalid.phpt]
+session rfc1867 sid only cookie [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_only_cookie.phpt]
+session rfc1867 sid post [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_post.phpt]
+=====================================================================
+
+
+=====================================================================
+TEST RESULT SUMMARY
+---------------------------------------------------------------------
+Exts skipped    :    0
+Exts tested     :    0
+---------------------------------------------------------------------
+
+Number of tests : 3909              3786
+Tests skipped   :  123 (  3.1%) --------
+Tests warned    :    0 (  0.0%) (  0.0%)
+Tests failed    :   26 (  0.7%) (  0.7%)
+Expected fail   :    8 (  0.2%) (  0.2%)
+Tests passed    : 3752 ( 96.0%) ( 99.1%)
+---------------------------------------------------------------------
+Time taken      :   52 seconds
+=====================================================================
+
+=====================================================================
+EXPECTED FAILED TEST SUMMARY
+---------------------------------------------------------------------
+Inconsistencies when accessing protected members [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\access_modifiers_008.phpt]  XFAIL REASON: Discussion: http://marc.info/?l=php-internals&m=120221184420957&w=2
+Inconsistencies when accessing protected members - 2 [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\access_modifiers_009.phpt]  XFAIL REASON: Discussion: http://marc.info/?l=php-internals&m=120221184420957&w=2
+Bug #48770 (call_user_func_array() fails to call parent from inheriting class) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48770.phpt]  XFAIL REASON: See Bug #48770
+Bug #48770 (call_user_func_array() fails to call parent from inheriting class) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48770_2.phpt]  XFAIL REASON: See Bug #48770
+Bug #48770 (call_user_func_array() fails to call parent from inheriting class) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48770_3.phpt]  XFAIL REASON: See Bug #48770
+Initial value of static var in method depends on the include time of the class definition [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\method_static_var.phpt]  XFAIL REASON: Maybe not a bug
+updateTimestamp never called when session data is empty [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\bug71162.phpt]  XFAIL REASON: Current session module is designed to write empty session always. In addition, current session module only supports SessionHandlerInterface only from PHP 7.0.
+Bug #73529 session_decode() silently fails on wrong input [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\bug73529.phpt]  XFAIL REASON: session_decode() does not return proper status.
+=====================================================================
+
+=====================================================================
+FAILED TEST SUMMARY
+---------------------------------------------------------------------
+Bug #35655 (whitespace following end of heredoc is lost) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug35655.phpt]
+Bug #48930 (__COMPILER_HALT_OFFSET__ incorrect in PHP>=5.3) [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48930.phpt]
+Bug #76439: Don't always strip leading whitespace from heredoc T_ENCAPSED_AND_WHITESPACE tokens [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug76439.phpt]
+Flexible heredoc syntax complex test 1: interpolated nested heredocs
+with different delimiter names [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test1.phpt]
+Flexible heredoc syntax complex test 2: interpolated nested heredocs
+with the same delimiter name [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test2.phpt]
+Flexible heredoc syntax complex test 3: interpolated nested heredocs
+with the same delimiter name with different levels of indentation [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test3.phpt]
+Flexible heredoc syntax complex test 4: interpolated variable with
+the same delimiter name as the heredoc [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test4.phpt]
+Flexible heredoc/nowdoc syntax [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-nowdoc.phpt]
+Heredoc with double quotes and wrong prefix [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\heredoc_013.phpt]
+Test whitespace following end of nowdoc [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_013.phpt]
+Highlighting empty nowdoc [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_014.phpt]
+Test nowdoc and line numbering [D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_015.phpt]
+Bug #37276 (problems witch $_POST array) [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\021.phpt]
+enable_post_data_reading: rfc1867 [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_02.phpt]
+enable_post_data_reading: using multiple input streams [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_05.phpt]
+enable_post_data_reading: using multiple input streams (more than 8k data) [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_06.phpt]
+enable_post_data_reading: seeking in php://input [D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_07.phpt]
+session rfc1867 [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867.phpt]
+session rfc1867 [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_inter.phpt]
+Bug #45392 (ob_start()/ob_end_clean() and memory_limit) [D:\a\php74-patch-build\php74-patch-build\src\tests\lang\bug45392.phpt]
+session rfc1867 sid cookie [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_cookie.phpt]
+session rfc1867 sid get [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_get.phpt]
+session rfc1867 sid get 2 [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_get_2.phpt]
+session rfc1867 sid cookie [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_invalid.phpt]
+session rfc1867 sid only cookie [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_only_cookie.phpt]
+session rfc1867 sid post [D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_post.phpt]
+=====================================================================
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug35655.phpt
+================================================================================
+<code><span style="color: #000000">
+<br /><span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;EOT<br /></span><span style="color: #DD0000">some&nbsp;string&nbsp;&nbsp;&nbsp;&nbsp;<br /></span><span style="color: #007700">EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+</span>
+</code>
+================================================================================
+002+ <br /><span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;EOT<br /></span><span style="color: #DD0000">some&nbsp;string&nbsp;&nbsp;&nbsp;&nbsp;<br /></span><span style="color: #007700">EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+002- <br /><span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;EOT<br /></span><span style="color: #DD0000">some&nbsp;string&nbsp;&nbsp;&nbsp;&nbsp;<br /></span><span style="color: #007700">EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug48930.phpt
+================================================================================
+__COMPILER_HALT_OFFSET__ is 124
+================================================================================
+001+ __COMPILER_HALT_OFFSET__ is 124
+001- __COMPILER_HALT_OFFSET__ is 116
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\bug76439.phpt
+================================================================================
+string(2) "1-"
+string(3) "2 -"
+string(3) "3	-"
+string(3) "4-4"
+string(4) "5-5-"
+string(5) "6-6-6"
+string(4) "7
+-"
+string(5) "8
+ -"
+string(1) "9"
+string(1) "-"
+string(2) " -"
+================================================================================
+007+ string(4) "7
+007- string(3) "7
+009+ string(5) "8
+009- string(4) "8
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test1.phpt
+================================================================================
+Notice: Undefined variable: b
+b
+ d in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test1.php on line 12
+string(6) "a
+
+c"
+================================================================================
+001+ Notice: Undefined variable: b
+001- string(5) "a
+003+  d in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test1.php on line 12
+004+ string(6) "a
+005+ 
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test2.phpt
+================================================================================
+Notice: Undefined variable: b
+b
+ d in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test2.php on line 12
+string(6) "a
+
+c"
+================================================================================
+001+ Notice: Undefined variable: b
+001- string(5) "a
+003+  d in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test2.php on line 12
+004+ string(6) "a
+005+ 
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test3.phpt
+================================================================================
+Notice: Undefined variable: b
+ b in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test3.php on line 13
+string(9) "  a
+ 
+c"
+================================================================================
+001+ Notice: Undefined variable: b
+002+  b in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test3.php on line 13
+003+ string(9) "  a
+004+  
+001- string(8) "  a
+002-  b
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-complex-test4.phpt
+================================================================================
+string(9) "Test
+FOO"
+string(17) "    Test
+    FOO"
+================================================================================
+001+ string(9) "Test
+001- string(8) "Test
+003+ string(17) "    Test
+003- string(16) "    Test
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\flexible-heredoc-nowdoc.phpt
+================================================================================
+string(0) ""
+string(0) ""
+string(0) ""
+    a
+   b
+
+  c
+
+ d
+e
+    a
+   b
+  c
+ d
+e
+
+    a
+
+   b
+
+  c
+
+ d
+
+e
+
+	a
+
+	a
+
+   b
+
+  c
+
+ d
+
+e
+
+    a
+   b
+  c
+ d
+e
+string(3) "Bar"
+string(5) "
+Bar"
+================================================================================
+045+ string(5) "
+045- string(4) "
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\heredoc_013.phpt
+================================================================================
+Parse error: syntax error, unexpected '<<<"MYLABEL"' (T_START_HEREDOC) in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\heredoc_013.php on line 4
+================================================================================
+001+ Parse error: syntax error, unexpected '<<<"MYLABEL"' (T_START_HEREDOC) in D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\heredoc_013.php on line 4
+001- Parse error: %s in %sheredoc_013.php on line %d
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_013.phpt
+================================================================================
+<code><span style="color: #000000">
+<span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;'EOT'<br /></span><span style="color: #DD0000">some&nbsp;string&nbsp;&nbsp;&nbsp;&nbsp;<br /></span><span style="color: #007700">EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+</span>
+</code>
+================================================================================
+002+ <span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;'EOT'<br /></span><span style="color: #DD0000">some&nbsp;string&nbsp;&nbsp;&nbsp;&nbsp;<br /></span><span style="color: #007700">EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+002- <span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;'EOT'<br /></span><span style="color: #DD0000">some&nbsp;string&nbsp;&nbsp;&nbsp;&nbsp;<br /></span><span style="color: #007700">EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_014.phpt
+================================================================================
+<code><span style="color: #000000">
+<span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;'EOT'<br />EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+</span>
+</code>
+================================================================================
+002+ <span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;'EOT'<br />EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+002- <span style="color: #0000BB">&lt;?php<br />&nbsp;&nbsp;$x&nbsp;</span><span style="color: #007700">=&nbsp;&lt;&lt;&lt;'EOT'<br />EOT<br />&nbsp;&nbsp;</span><span style="color: #0000BB">$y&nbsp;</span><span style="color: #007700">=&nbsp;</span><span style="color: #0000BB">2</span><span style="color: #007700">;<br /></span><span style="color: #0000BB">?&gt;</span>
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\Zend\tests\nowdoc_015.phpt
+================================================================================
+6
+string(0) ""
+10
+string(0) ""
+14
+string(4) "test"
+19
+string(4) "test"
+24
+string(25) "test1
+test2
+
+test3
+
+"
+34
+string(25) "test1
+test2
+
+test3
+
+"
+44
+ok
+================================================================================
+010+ string(25) "test1
+010- string(20) "test1
+017+ string(25) "test1
+017- string(20) "test1
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\tests\basic\021.phpt
+================================================================================
+array(1) {
+  ["pics"]=>
+  array(5) {
+    ["name"]=>
+    string(12) "bug37276.txt"
+    ["type"]=>
+    string(10) "text/plain"
+    ["tmp_name"]=>
+    string(56) "D:\a\php74-patch-build\php74-patch-build\src\php32F2.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(10)
+  }
+}
+array(1) {
+  ["submitter"]=>
+  string(8) "testname"
+}
+================================================================================
+013+     int(10)
+013-     int(9)
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_02.phpt
+================================================================================
+array(0) {
+}
+array(0) {
+}
+string(224) "-----------------------------20896060251896012921717172737
+Content-Disposition: form-data; name="file1"; filename="file1.txt"
+Content-Type: text/plain-file
+
+1
+-----------------------------20896060251896012921717172737--"
+string(224) "-----------------------------20896060251896012921717172737
+Content-Disposition: form-data; name="file1"; filename="file1.txt"
+Content-Type: text/plain-file
+
+1
+-----------------------------20896060251896012921717172737--"
+================================================================================
+005+ string(224) "-----------------------------20896060251896012921717172737
+006+ Content-Disposition: form-data; name="file1"; filename="file1.txt"
+007+ Content-Type: text/plain-file
+008+ 
+009+ 1
+010+ -----------------------------20896060251896012921717172737--"
+011+ string(224) "-----------------------------20896060251896012921717172737
+012+ Content-Disposition: form-data; name="file1"; filename="file1.txt"
+013+ Content-Type: text/plain-file
+014+ 
+015+ 1
+005- string(%d) "-----------------------------20896060251896012921717172737
+006- Content-Disposition: form-data; name="file1"; filename="file1.txt"
+007- Content-Type: text/plain-file
+008- 
+009- 1
+011- string(%d) "-----------------------------20896060251896012921717172737
+012- Content-Disposition: form-data; name="file1"; filename="file1.txt"
+013- Content-Type: text/plain-file
+014- 
+015- 1
+016- -----------------------------20896060251896012921717172737--"
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_05.phpt
+================================================================================
+Test
+OOnnee  lliinnee  ooff  ddaattaa
+Done
+================================================================================
+002+ OOnnee  lliinnee  ooff  ddaattaa
+002- OOnnee  lliinnee  ooff  ddaattaa
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_06.phpt
+================================================================================
+Test
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+..
+Done
+================================================================================
+002+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+003+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+004+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+005+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+006+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+007+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+008+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+009+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+010+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+011+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+012+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+013+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+014+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+015+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+016+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+017+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+018+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+019+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+020+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+021+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+022+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+023+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+024+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+025+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+026+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+027+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+028+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+029+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+030+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+031+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+032+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+033+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+034+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+035+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+036+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+037+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+038+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+039+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+040+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+041+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+042+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+043+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+044+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+045+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+046+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+047+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+048+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+049+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+050+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+051+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+052+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+053+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+054+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+055+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+056+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+057+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+058+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+059+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+060+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+061+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+062+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+063+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+064+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+065+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+066+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+067+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+068+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+069+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+070+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+071+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+072+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+073+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+074+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+075+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+076+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+077+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+078+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+079+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+080+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+081+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+082+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+083+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+084+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+085+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+086+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+087+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+088+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+089+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+090+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+091+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+092+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+093+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+094+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+095+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+096+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+097+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+098+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+099+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+100+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+101+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+102+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+103+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+104+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+105+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+106+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+107+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+108+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+109+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+110+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+111+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+112+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+113+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+114+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+115+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+116+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+117+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+118+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+119+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+120+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+121+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+122+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+123+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+124+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+125+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+126+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+127+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+128+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+129+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+130+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+131+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+132+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+133+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+134+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+135+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+136+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+137+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+138+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+139+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+140+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+141+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+142+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+143+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+144+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+145+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+146+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+147+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+148+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+149+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+150+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+151+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+152+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+153+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+154+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+155+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+156+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+157+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+158+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+159+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+160+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+161+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+162+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+163+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+164+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+165+ 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+166+ ..
+002- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+003- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+004- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+005- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+006- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+007- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+008- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+009- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+010- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+011- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+012- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+013- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+014- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+015- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+016- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+017- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+018- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+019- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+020- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+021- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+022- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+023- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+024- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+025- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+026- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+027- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+028- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+029- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+030- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+031- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+032- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+033- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+034- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+035- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+036- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+037- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+038- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+039- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+040- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+041- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+042- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+043- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+044- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+045- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+046- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+047- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+048- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+049- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+050- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+051- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+052- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+053- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+054- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+055- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+056- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+057- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+058- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+059- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+060- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+061- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+062- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+063- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+064- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+065- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+066- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+067- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+068- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+069- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+070- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+071- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+072- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+073- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+074- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+075- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+076- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+077- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+078- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+079- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+080- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+081- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+082- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+083- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+084- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+085- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+086- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+087- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+088- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+089- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+090- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+091- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+092- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+093- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+094- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+095- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+096- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+097- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+098- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+099- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+100- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+101- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+102- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+103- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+104- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+105- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+106- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+107- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+108- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+109- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+110- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+111- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+112- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+113- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+114- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+115- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+116- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+117- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+118- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+119- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+120- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+121- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+122- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+123- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+124- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+125- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+126- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+127- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+128- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+129- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+130- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+131- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+132- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+133- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+134- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+135- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+136- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+137- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+138- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+139- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+140- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+141- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+142- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+143- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+144- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+145- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+146- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+147- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+148- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+149- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+150- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+151- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+152- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+153- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+154- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+155- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+156- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+157- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+158- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+159- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+160- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+161- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+162- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+163- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+164- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+165- 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+166- ..
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\tests\basic\enable_post_data_reading_07.phpt
+================================================================================
+Test
+315371
+Done
+================================================================================
+002+ 315371
+002- 315371
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867.phpt
+================================================================================
+string(13) "rfc1867-tests"
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4C18.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4C19.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+031+ NULL
+031- array(5) {
+032-   ["start_time"]=>
+033-   int(%d)
+034-   ["content_length"]=>
+035-   int(%d)
+036-   ["bytes_processed"]=>
+037-   int(%d)
+038-   ["done"]=>
+039-   bool(true)
+040-   ["files"]=>
+041-   array(2) {
+042-     [0]=>
+043-     array(7) {
+044-       ["field_name"]=>
+045-       string(5) "file1"
+046-       ["name"]=>
+047-       string(9) "file1.txt"
+048-       ["tmp_name"]=>
+049-       string(%d) "%s"
+050-       ["error"]=>
+051-       int(0)
+052-       ["done"]=>
+053-       bool(true)
+054-       ["start_time"]=>
+055-       int(%d)
+056-       ["bytes_processed"]=>
+057-       int(1)
+058-     }
+059-     [1]=>
+060-     array(7) {
+061-       ["field_name"]=>
+062-       string(5) "file2"
+063-       ["name"]=>
+064-       string(9) "file2.txt"
+065-       ["tmp_name"]=>
+066-       string(%d) "%s"
+067-       ["error"]=>
+068-       int(0)
+069-       ["done"]=>
+070-       bool(true)
+071-       ["start_time"]=>
+072-       int(%d)
+073-       ["bytes_processed"]=>
+074-       int(1)
+075-     }
+076-   }
+077- }
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_inter.phpt
+================================================================================
+string(13) "rfc1867-tests"
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4D8F.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4D90.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+NULL
+================================================================================
+030+ NULL
+031+ NULL
+030- array(5) {
+031-   ["start_time"]=>
+032-   int(%d)
+033-   ["content_length"]=>
+034-   int(%d)
+035-   ["bytes_processed"]=>
+036-   int(%d)
+037-   ["done"]=>
+038-   bool(true)
+039-   ["files"]=>
+040-   array(2) {
+041-     [0]=>
+042-     array(7) {
+043-       ["field_name"]=>
+044-       string(5) "file1"
+045-       ["name"]=>
+046-       string(9) "file1.txt"
+047-       ["tmp_name"]=>
+048-       string(%d) "%s"
+049-       ["error"]=>
+050-       int(0)
+051-       ["done"]=>
+052-       bool(true)
+053-       ["start_time"]=>
+054-       int(%d)
+055-       ["bytes_processed"]=>
+056-       int(1)
+057-     }
+058-     [1]=>
+059-     array(7) {
+060-       ["field_name"]=>
+061-       string(5) "file2"
+062-       ["name"]=>
+063-       string(9) "file2.txt"
+064-       ["tmp_name"]=>
+065-       string(%d) "%s"
+066-       ["error"]=>
+067-       int(0)
+068-       ["done"]=>
+069-       bool(true)
+070-       ["start_time"]=>
+071-       int(%d)
+072-       ["bytes_processed"]=>
+073-       int(1)
+074-     }
+075-   }
+076- }
+077- NULL
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\tests\lang\bug45392.phpt
+================================================================================
+2
+
+Fatal error: Allowed memory size of 2097152 bytes exhausted (tried to allocate 1523712 bytes) in D:\a\php74-patch-build\php74-patch-build\src\tests\lang\bug45392.php on line 7
+================================================================================
+002+ 
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_cookie.phpt
+================================================================================
+string(13) "rfc1867-tests"
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4ED7.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4ED8.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+031+ NULL
+031- array(5) {
+032-   ["start_time"]=>
+033-   int(%d)
+034-   ["content_length"]=>
+035-   int(%d)
+036-   ["bytes_processed"]=>
+037-   int(%d)
+038-   ["done"]=>
+039-   bool(true)
+040-   ["files"]=>
+041-   array(2) {
+042-     [0]=>
+043-     array(7) {
+044-       ["field_name"]=>
+045-       string(5) "file1"
+046-       ["name"]=>
+047-       string(9) "file1.txt"
+048-       ["tmp_name"]=>
+049-       string(%d) "%s"
+050-       ["error"]=>
+051-       int(0)
+052-       ["done"]=>
+053-       bool(true)
+054-       ["start_time"]=>
+055-       int(%d)
+056-       ["bytes_processed"]=>
+057-       int(1)
+058-     }
+059-     [1]=>
+060-     array(7) {
+061-       ["field_name"]=>
+062-       string(5) "file2"
+063-       ["name"]=>
+064-       string(9) "file2.txt"
+065-       ["tmp_name"]=>
+066-       string(%d) "%s"
+067-       ["error"]=>
+068-       int(0)
+069-       ["done"]=>
+070-       bool(true)
+071-       ["start_time"]=>
+072-       int(%d)
+073-       ["bytes_processed"]=>
+074-       int(1)
+075-     }
+076-   }
+077- }
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_get.phpt
+================================================================================
+string(13) "rfc1867-tests"
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4F16.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4F17.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+031+ NULL
+031- array(5) {
+032-   ["start_time"]=>
+033-   int(%d)
+034-   ["content_length"]=>
+035-   int(%d)
+036-   ["bytes_processed"]=>
+037-   int(%d)
+038-   ["done"]=>
+039-   bool(true)
+040-   ["files"]=>
+041-   array(2) {
+042-     [0]=>
+043-     array(7) {
+044-       ["field_name"]=>
+045-       string(5) "file1"
+046-       ["name"]=>
+047-       string(9) "file1.txt"
+048-       ["tmp_name"]=>
+049-       string(%d) "%s"
+050-       ["error"]=>
+051-       int(0)
+052-       ["done"]=>
+053-       bool(true)
+054-       ["start_time"]=>
+055-       int(%d)
+056-       ["bytes_processed"]=>
+057-       int(1)
+058-     }
+059-     [1]=>
+060-     array(7) {
+061-       ["field_name"]=>
+062-       string(5) "file2"
+063-       ["name"]=>
+064-       string(9) "file2.txt"
+065-       ["tmp_name"]=>
+066-       string(%d) "%s"
+067-       ["error"]=>
+068-       int(0)
+069-       ["done"]=>
+070-       bool(true)
+071-       ["start_time"]=>
+072-       int(%d)
+073-       ["bytes_processed"]=>
+074-       int(1)
+075-     }
+076-   }
+077- }
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_get_2.phpt
+================================================================================
+string(13) "rfc1867-tests"
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4F64.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4F65.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+031+ NULL
+031- array(5) {
+032-   ["start_time"]=>
+033-   int(%d)
+034-   ["content_length"]=>
+035-   int(%d)
+036-   ["bytes_processed"]=>
+037-   int(%d)
+038-   ["done"]=>
+039-   bool(true)
+040-   ["files"]=>
+041-   array(2) {
+042-     [0]=>
+043-     array(7) {
+044-       ["field_name"]=>
+045-       string(5) "file1"
+046-       ["name"]=>
+047-       string(9) "file1.txt"
+048-       ["tmp_name"]=>
+049-       string(%d) "%s"
+050-       ["error"]=>
+051-       int(0)
+052-       ["done"]=>
+053-       bool(true)
+054-       ["start_time"]=>
+055-       int(%d)
+056-       ["bytes_processed"]=>
+057-       int(1)
+058-     }
+059-     [1]=>
+060-     array(7) {
+061-       ["field_name"]=>
+062-       string(5) "file2"
+063-       ["name"]=>
+064-       string(9) "file2.txt"
+065-       ["tmp_name"]=>
+066-       string(%d) "%s"
+067-       ["error"]=>
+068-       int(0)
+069-       ["done"]=>
+070-       bool(true)
+071-       ["start_time"]=>
+072-       int(%d)
+073-       ["bytes_processed"]=>
+074-       int(1)
+075-     }
+076-   }
+077- }
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_invalid.phpt
+================================================================================
+string(0) ""
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4FA2.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4FA3.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+001+ string(0) ""
+002+ bool(true)
+003+ array(2) {
+004+   ["file1"]=>
+005+   array(5) {
+006+     ["name"]=>
+007+     string(9) "file1.txt"
+008+     ["type"]=>
+009+     string(0) ""
+010+     ["tmp_name"]=>
+011+     string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4FA2.tmp"
+012+     ["error"]=>
+013+     int(0)
+014+     ["size"]=>
+015+     int(1)
+016+   }
+017+   ["file2"]=>
+001- Warning: Unknown: The session id is too long or contains illegal characters, valid characters are a-z, A-Z, 0-9 and '-,' in Unknown on line 0
+002- 
+003- Warning: Unknown: Failed to read session data: files (path: ) in Unknown on line 0
+004- 
+005- Warning: Unknown: Failed to write session data (files). Please verify that the current setting of session.save_path is correct () in Unknown on line 0
+006- 
+007- Warning: Unknown: The session id is too long or contains illegal characters, valid characters are a-z, A-Z, 0-9 and '-,' in Unknown on line 0
+008- 
+009- Warning: Unknown: Failed to read session data: files (path: ) in Unknown on line 0
+010- 
+011- Warning: Unknown: Failed to write session data (files). Please verify that the current setting of session.save_path is correct () in Unknown on line 0
+012- string(%d) ""
+013- bool(true)
+014- array(2) {
+015-   ["file1"]=>
+018-     string(9) "file1.txt"
+020+     string(9) "file2.txt"
+028-   ["file2"]=>
+029-   array(5) {
+030+ }
+031+ NULL
+030-     ["name"]=>
+031-     string(9) "file2.txt"
+032-     ["type"]=>
+033-     string(0) ""
+034-     ["tmp_name"]=>
+035-     string(%d) "%s"
+036-     ["error"]=>
+037-     int(0)
+038-     ["size"]=>
+039-     int(1)
+040-   }
+041- }
+042- array(5) {
+043-   ["start_time"]=>
+044-   int(%d)
+045-   ["content_length"]=>
+046-   int(469)
+047-   ["bytes_processed"]=>
+048-   int(469)
+049-   ["done"]=>
+050-   bool(true)
+051-   ["files"]=>
+052-   array(2) {
+053-     [0]=>
+054-     array(7) {
+055-       ["field_name"]=>
+056-       string(5) "file1"
+057-       ["name"]=>
+058-       string(9) "file1.txt"
+059-       ["tmp_name"]=>
+060-       string(%d) "%s"
+061-       ["error"]=>
+062-       int(0)
+063-       ["done"]=>
+064-       bool(true)
+065-       ["start_time"]=>
+066-       int(%d)
+067-       ["bytes_processed"]=>
+068-       int(1)
+069-     }
+070-     [1]=>
+071-     array(7) {
+072-       ["field_name"]=>
+073-       string(5) "file2"
+074-       ["name"]=>
+075-       string(9) "file2.txt"
+076-       ["tmp_name"]=>
+077-       string(%d) "%s"
+078-       ["error"]=>
+079-       int(0)
+080-       ["done"]=>
+081-       bool(true)
+082-       ["start_time"]=>
+083-       int(%d)
+084-       ["bytes_processed"]=>
+085-       int(1)
+086-     }
+087-   }
+088- }
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_only_cookie.phpt
+================================================================================
+string(13) "rfc1867-tests"
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4FF0.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php4FF1.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+031+ NULL
+031- array(5) {
+032-   ["start_time"]=>
+033-   int(%d)
+034-   ["content_length"]=>
+035-   int(%d)
+036-   ["bytes_processed"]=>
+037-   int(%d)
+038-   ["done"]=>
+039-   bool(true)
+040-   ["files"]=>
+041-   array(2) {
+042-     [0]=>
+043-     array(7) {
+044-       ["field_name"]=>
+045-       string(5) "file1"
+046-       ["name"]=>
+047-       string(9) "file1.txt"
+048-       ["tmp_name"]=>
+049-       string(%d) "%s"
+050-       ["error"]=>
+051-       int(0)
+052-       ["done"]=>
+053-       bool(true)
+054-       ["start_time"]=>
+055-       int(%d)
+056-       ["bytes_processed"]=>
+057-       int(1)
+058-     }
+059-     [1]=>
+060-     array(7) {
+061-       ["field_name"]=>
+062-       string(5) "file2"
+063-       ["name"]=>
+064-       string(9) "file2.txt"
+065-       ["tmp_name"]=>
+066-       string(%d) "%s"
+067-       ["error"]=>
+068-       int(0)
+069-       ["done"]=>
+070-       bool(true)
+071-       ["start_time"]=>
+072-       int(%d)
+073-       ["bytes_processed"]=>
+074-       int(1)
+075-     }
+076-   }
+077- }
+================================================================================
+
+
+
+================================================================================
+D:\a\php74-patch-build\php74-patch-build\src\ext\session\tests\rfc1867_sid_post.phpt
+================================================================================
+string(13) "rfc1867-tests"
+bool(true)
+array(2) {
+  ["file1"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file1.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php506D.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+  ["file2"]=>
+  array(5) {
+    ["name"]=>
+    string(9) "file2.txt"
+    ["type"]=>
+    string(0) ""
+    ["tmp_name"]=>
+    string(51) "C:\Users\runneradmin\AppData\Local\Temp\php506E.tmp"
+    ["error"]=>
+    int(0)
+    ["size"]=>
+    int(1)
+  }
+}
+NULL
+================================================================================
+031+ NULL
+031- array(5) {
+032-   ["start_time"]=>
+033-   int(%d)
+034-   ["content_length"]=>
+035-   int(%d)
+036-   ["bytes_processed"]=>
+037-   int(%d)
+038-   ["done"]=>
+039-   bool(true)
+040-   ["files"]=>
+041-   array(2) {
+042-     [0]=>
+043-     array(7) {
+044-       ["field_name"]=>
+045-       string(5) "file1"
+046-       ["name"]=>
+047-       string(9) "file1.txt"
+048-       ["tmp_name"]=>
+049-       string(%d) "%s"
+050-       ["error"]=>
+051-       int(0)
+052-       ["done"]=>
+053-       bool(true)
+054-       ["start_time"]=>
+055-       int(%d)
+056-       ["bytes_processed"]=>
+057-       int(1)
+058-     }
+059-     [1]=>
+060-     array(7) {
+061-       ["field_name"]=>
+062-       string(5) "file2"
+063-       ["name"]=>
+064-       string(9) "file2.txt"
+065-       ["tmp_name"]=>
+066-       string(%d) "%s"
+067-       ["error"]=>
+068-       int(0)
+069-       ["done"]=>
+070-       bool(true)
+071-       ["start_time"]=>
+072-       int(%d)
+073-       ["bytes_processed"]=>
+074-       int(1)
+075-     }
+076-   }
+077- }
+================================================================================
+
+
+
+
+================================================================================
+BUILD ENVIRONMENT
+================================================================================
+OS:
+WINNT - Windows NT runnervm4wwbs 10.0 build 20348 (Windows Server 2016) i586
+
+Autoconf:
+N/A
+Bundled Libtool:
+N/A
+System Libtool:
+N/A
+Compiler:
+N/A
+Bison:
+
+Libraries:
+N/A
+
+
+================================================================================
+PHPINFO
+================================================================================

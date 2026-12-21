@@ -1,0 +1,25 @@
+downloaded: https://downloads.php.net/~windows/pecl/releases/sqlsrv/5.10.0/php_sqlsrv-5.10.0-7.4-nts-vc15-x86.zip (591240 bytes)
+downloaded: https://downloads.php.net/~windows/pecl/releases/pdo_sqlsrv/5.10.0/php_pdo_sqlsrv-5.10.0-7.4-nts-vc15-x86.zip (586763 bytes)
+--- files in the downloaded packages
+  \pdo_sqlsrv\CREDITS  54 bytes
+  \pdo_sqlsrv\LICENSE  1115 bytes
+  \pdo_sqlsrv\php_pdo_sqlsrv.dll  169984 bytes
+  \pdo_sqlsrv\php_pdo_sqlsrv.pdb  1953792 bytes
+  \sqlsrv\CREDITS  41 bytes
+  \sqlsrv\LICENSE  1115 bytes
+  \sqlsrv\php_sqlsrv.dll  178688 bytes
+  \sqlsrv\php_sqlsrv.pdb  1937408 bytes
+--- load test (php.exe)
+PHP 7.4.33 32bit NTS
+sqlsrv loaded: yes 5.10.0
+pdo_sqlsrv loaded: yes 5.10.0
+PDO drivers: sqlsrv
+connect test (no DB expected): SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+
+--- load test (php-cgi.exe, same as App Service)
+PHP 7.4.33 32bit NTS
+sqlsrv loaded: yes 5.10.0
+pdo_sqlsrv loaded: yes 5.10.0
+PDO drivers: sqlsrv
+connect test (no DB expected): SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+

@@ -1,0 +1,2 @@
+5224f2ed Avoid state corruption via bailout
+dca8d556 Update versions for PHP 7.4.33

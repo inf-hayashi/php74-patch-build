@@ -1,0 +1,400 @@
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\SODIUM_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib libsodium.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sodium.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sodium.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sodium.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sodium.exp
+EXT sodium build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_sqlite3.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\SQLITE3_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib libsqlite3.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sqlite3.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sqlite3.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sqlite3.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sqlite3.exp
+EXT sqlite3 build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_sysvshm.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\SYSVSHM_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib  kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sysvshm.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sysvshm.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sysvshm.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sysvshm.exp
+EXT sysvshm build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_tidy.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\TIDY_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib tidy_a.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_tidy.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_tidy.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_tidy.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_tidy.exp
+EXT tidy build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_zend_test.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\ZEND_TEST_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib  kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_zend_test.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_zend_test.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_zend_test.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_zend_test.exp
+EXT zend_test build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_exif.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\MBSTRING_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib onig_a.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mbstring.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mbstring.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mbstring.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mbstring.exp
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\EXIF_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib php_mbstring.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_exif.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_exif.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:D:\a\php74-patch-build\php74-patch-build\obj\Release
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_exif.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_exif.exp
+EXT exif build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_mysqli.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\MYSQLI_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib  kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mysqli.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mysqli.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mysqli.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mysqli.exp
+EXT mysqli build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_pdo_firebird.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\PDO_FIREBIRD_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib fbclient_ms.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_firebird.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_firebird.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_firebird.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_firebird.exp
+EXT pdo_firebird build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_pdo_mysql.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\PDO_MYSQL_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib  kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_mysql.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_mysql.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_mysql.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_mysql.exp
+EXT pdo_mysql build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_pdo_odbc.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\PDO_ODBC_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib odbc32.lib odbccp32.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_odbc.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_odbc.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_odbc.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_odbc.exp
+EXT pdo_odbc build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_pdo_pgsql.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\PDO_PGSQL_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib libpq.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_pgsql.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_pgsql.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_pgsql.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_pgsql.exp
+EXT pdo_pgsql build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_pdo_sqlite.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\PDO_SQLITE_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib libsqlite3.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_sqlite.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_sqlite.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_sqlite.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_sqlite.exp
+EXT pdo_sqlite build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_soap.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\SOAP_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib  kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_soap.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_soap.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_soap.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_soap.exp
+EXT soap build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_xmlrpc.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\XMLRPC_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib  kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xmlrpc.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xmlrpc.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" 
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xmlrpc.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xmlrpc.exp
+EXT xmlrpc build complete
+
+D:\a\php74-patch-build\php74-patch-build\src>"C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "php_xsl.dll" 
+Recreating build dirs
+libiconv_a.lib(iconv1.obj) : MSIL .netmodule or module compiled with /GL found; restarting link with /LTCG; add /LTCG to the link command line to improve linker performance
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.exp
+Generating code
+Finished generating code
+	"link.exe" @"D:\a\php74-patch-build\php74-patch-build\obj\Release\resp\XSL_GLOBAL_OBJS.txt" D:\a\php74-patch-build\php74-patch-build\obj\Release\php7.lib libxslt_a.lib libexslt_a.lib kernel32.lib ole32.lib user32.lib advapi32.lib shell32.lib ws2_32.lib Dnsapi.lib psapi.lib bcrypt.lib imagehlp.lib argon2_a.lib D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xsl.dll.res /out:D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xsl.dll /dll /nologo  "/d2:-AllowCompatibleILVersions" /GUARD:CF /incremental:no /debug /opt:ref,icf /libpath:"D:\a\php74-patch-build\php74-patch-build\deps\lib" /NXCOMPAT /DYNAMICBASE /libpath:"..\deps\lib" /libpath:"..\deps\lib" /libpath:"..\deps\lib"
+   Creating library D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xsl.lib and object D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xsl.exp
+EXT xsl build complete
+	for %T in () do "C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.16.27023\bin\HostX64\x64\nmake.exe" /I /nologo "%T"
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_phpdbg_webhelper.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_bz2.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_com_dotnet.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_curl.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_dba.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_enchant.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_ffi.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_fileinfo.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_ftp.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_gd2.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_gettext.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_gmp.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_imap.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_intl.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_ldap.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mbstring.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_odbc.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_opcache.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_openssl.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pgsql.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_shmop.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_snmp.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sockets.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sodium.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sqlite3.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_sysvshm.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_tidy.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_zend_test.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_exif.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_mysqli.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_firebird.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_mysql.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_odbc.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_pgsql.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_pdo_sqlite.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_soap.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xmlrpc.lib
+        1 file(s) copied.
+D:\a\php74-patch-build\php74-patch-build\obj\Release\php_xsl.lib
+        1 file(s) copied.
+	"cl.exe" /nologo /FoD:\a\php74-patch-build\php74-patch-build\obj\Release\ /FdD:\a\php74-patch-build\php74-patch-build\obj\Release\ /FpD:\a\php74-patch-build\php74-patch-build\obj\Release\ /FRD:\a\php74-patch-build\php74-patch-build\obj\Release /FeD:\a\php74-patch-build\php74-patch-build\obj\Release\deplister.exe win32\build\deplister.c imagehlp.lib
+deplister.c
+win32\build\deplister.c(49): warning C4090: 'function': different 'const' qualifiers
+win32\build\deplister.c(49): warning C4028: formal parameter 2 different from declaration
+win32\build\deplister.c(49): warning C4028: formal parameter 3 different from declaration
+win32\build\deplister.c(49): warning C4028: formal parameter 4 different from declaration
+win32\build\deplister.c(49): warning C4028: formal parameter 5 different from declaration
+	rd /s /q D:\a\php74-patch-build\php74-patch-build\obj\Release\php-7.4.33
+The system cannot find the file specified.
+	rd /s /q D:\a\php74-patch-build\php74-patch-build\obj\Release\pecl-7.4.33
+The system cannot find the file specified.
+	del /f /q D:\a\php74-patch-build\php74-patch-build\obj\Release\php-7.4.33-nts-Win32-vc15-x64.zip
+Could Not Find D:\a\php74-patch-build\php74-patch-build\obj\Release\php-7.4.33-nts-Win32-vc15-x64.zip
+	del /f /q D:\a\php74-patch-build\php74-patch-build\obj\Release\php-debug-pack-7.4.33-nts-Win32-vc15-x64.zip
+Could Not Find D:\a\php74-patch-build\php74-patch-build\obj\Release\php-debug-pack-7.4.33-nts-Win32-vc15-x64.zip
+	del /f /q D:\a\php74-patch-build\php74-patch-build\obj\Release\pecl-7.4.33-nts-Win32-vc15-x64.zip
+Could Not Find D:\a\php74-patch-build\php74-patch-build\obj\Release\pecl-7.4.33-nts-Win32-vc15-x64.zip
+	C:\Users\runneradmin\AppData\Local\Temp\php-09bf03ed-f09f-42ba-b21e-0fcdf16c751e\php-sdk\bin\php\do_php.bat -d date.timezone=UTC -n -dphar.readonly=0 win32/build/mkdist.php "7.4.33" "D:\a\php74-patch-build\php74-patch-build\obj\Release" "D:\a\php74-patch-build\php74-patch-build\deps" "php7.dll" "php-cgi.exe php.exe php-win.exe php7embed.lib phpdbg.exe php7phpdbg.dll" "php_phpdbg_webhelper.dll php_bz2.dll php_com_dotnet.dll php_curl.dll php_dba.dll php_enchant.dll php_ffi.dll php_fileinfo.dll php_ftp.dll php_gd2.dll php_gettext.dll php_gmp.dll php_imap.dll php_intl.dll php_ldap.dll php_mbstring.dll php_odbc.dll php_opcache.dll php_openssl.dll php_pgsql.dll php_shmop.dll php_snmp.dll php_sockets.dll php_sodium.dll php_sqlite3.dll php_sysvshm.dll php_tidy.dll php_zend_test.dll php_exif.dll php_mysqli.dll php_pdo_firebird.dll php_pdo_mysql.dll php_pdo_odbc.dll php_pdo_pgsql.dll php_pdo_sqlite.dll php_soap.dll php_xmlrpc.dll php_xsl.dll " " " "D:\a\php74-patch-build\php74-patch-build\deps\template"
+Making dist for D:\a\php74-patch-build\php74-patch-build\obj\Release
+Copying php7.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying php-cgi.exe from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying php.exe from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying php-win.exe from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying php7embed.lib from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying phpdbg.exe from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying php7phpdbg.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33
+Copying php_phpdbg_webhelper.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_bz2.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_com_dotnet.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_curl.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_dba.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_enchant.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_ffi.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_fileinfo.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_ftp.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_gd2.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_gettext.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_gmp.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_imap.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_intl.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_ldap.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_mbstring.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_odbc.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_opcache.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_openssl.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_pgsql.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_shmop.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_snmp.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_sockets.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_sodium.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_sqlite3.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_sysvshm.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_tidy.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_zend_test.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_exif.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_mysqli.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_pdo_firebird.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_pdo_mysql.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_pdo_odbc.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_pdo_pgsql.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_pdo_sqlite.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_soap.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_xmlrpc.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+Copying php_xsl.dll from D:\a\php74-patch-build\php74-patch-build\obj\Release to D:\a\php74-patch-build\php74-patch-build\obj\Release/php-7.4.33/ext
+WARNING: distro depends on imagehlp.dll, but could not find it on your system
+Array
+(
+    [0] => D:\a\php74-patch-build\php74-patch-build\deps\template/ssl
+)
+Generating pharcommand.phar
+adding clicommand.inc
+adding directorygraphiterator.inc
+adding directorytreeiterator.inc
+adding invertedregexiterator.inc
+adding phar.inc
+adding pharcommand.inc
+Creating phar.phar.bat
+	cd D:\a\php74-patch-build\php74-patch-build\obj\Release\php-7.4.33
+	7za.exe a ..\php-7.4.33-nts-Win32-vc15-x64.zip .
+
+7-Zip (a) 26.03 (x86) : Copyright (c) 1999-2026 Igor Pavlov : 2026-09-03
+
+Scanning the drive:
+7 folders, 84 files, 68939561 bytes (66 MiB)
+
+Creating archive: ..\php-7.4.33-nts-Win32-vc15-x64.zip
+
+Add new data to archive: 7 folders, 84 files, 68939561 bytes (66 MiB)
+
+
+Files read from disk: 84
+Archive size: 25608431 bytes (25 MiB)
+Everything is Ok
+	cd D:\a\php74-patch-build\php74-patch-build\obj\Release\pecl-7.4.33
+	7za.exe a ..\pecl-7.4.33-nts-Win32-vc15-x64.zip .
+
+7-Zip (a) 26.03 (x86) : Copyright (c) 1999-2026 Igor Pavlov : 2026-09-03
+
+Scanning the drive:
+0 files, 0 bytes
+
+Creating archive: ..\pecl-7.4.33-nts-Win32-vc15-x64.zip
+
+Add new data to archive: 0 files, 0 bytes
+
+
+Files read from disk: 0
+Archive size: 22 bytes (1 KiB)
+Everything is Ok
+	cd D:\a\php74-patch-build\php74-patch-build\obj\Release\php-test-pack-7.4.33
+	7za.exe a ..\php-test-pack-7.4.33.zip .
+
+7-Zip (a) 26.03 (x86) : Copyright (c) 1999-2026 Igor Pavlov : 2026-09-03
+
+Scanning the drive:
+314 folders, 17059 files, 36268073 bytes (35 MiB)
+
+Creating archive: ..\php-test-pack-7.4.33.zip
+
+Add new data to archive: 314 folders, 17059 files, 36268073 bytes (35 MiB)
+
+
+Files read from disk: 17059
+Archive size: 14377041 bytes (14 MiB)
+Everything is Ok
+	cd D:\a\php74-patch-build\php74-patch-build\obj\Release
+	7za.exe a php-debug-pack-7.4.33-nts-Win32-vc15-x64.zip *.pdb
+
+7-Zip (a) 26.03 (x86) : Copyright (c) 1999-2026 Igor Pavlov : 2026-09-03
+
+Scanning the drive:
+71 files, 84643840 bytes (81 MiB)
+
+Creating archive: php-debug-pack-7.4.33-nts-Win32-vc15-x64.zip
+
+Add new data to archive: 71 files, 84643840 bytes (81 MiB)
+
+
+Files read from disk: 71
+Archive size: 21456309 bytes (21 MiB)
+Everything is Ok
+	7za.exe a php-devel-pack-7.4.33-nts-Win32-vc15-x64.zip php-7.4.33-devel-vc15-x64
+
+7-Zip (a) 26.03 (x86) : Copyright (c) 1999-2026 Igor Pavlov : 2026-09-03
+
+Scanning the drive:
+39 folders, 375 files, 6148080 bytes (6004 KiB)
+
+Creating archive: php-devel-pack-7.4.33-nts-Win32-vc15-x64.zip
+
+Add new data to archive: 39 folders, 375 files, 6148080 bytes (6004 KiB)
+
+
+Files read from disk: 375
+Archive size: 1141072 bytes (1115 KiB)
+Everything is Ok
+	cd D:\a\php74-patch-build\php74-patch-build\obj\Release
+link: missing operand after '/?'
+Try 'link --help' for more information.
+..\obj\Release\php-7.4.33-nts-Win32-vc15-x64.zip
+..\obj\Release\php-debug-pack-7.4.33-nts-Win32-vc15-x64.zip
+..\obj\Release\php-devel-pack-7.4.33-nts-Win32-vc15-x64.zip
+..\obj\Release\php-test-pack-7.4.33.zip
+4 File(s) copied
+
+Name                                           Length
+----                                           ------
+php-7.4.33-nts-Win32-vc15-x64.zip            25608517
+php-debug-pack-7.4.33-nts-Win32-vc15-x64.zip 21456309
+php-devel-pack-7.4.33-nts-Win32-vc15-x64.zip  1141072
+php-test-pack-7.4.33.zip                     14377041
+
+

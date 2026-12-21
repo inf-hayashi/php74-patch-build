@@ -1,0 +1,7 @@
+job: patched-x64
+deps:   success
+source: success
+build:  success
+smoke:  success
+pecl:   success
+tests:  success

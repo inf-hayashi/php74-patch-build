@@ -1,0 +1,25 @@
+=== variant: vanilla-x64
+--- [1] GET  exit=0
+X-Powered-By: PHP/7.4.33
+Content-type: text/html; charset=UTF-8
+
+PHP 7.4.33 / SAPI=cgi-fcgi / arch=64bit
+
+--- [2] multipart upload  exit=0
+X-Powered-By: PHP/7.4.33
+Content-type: text/html; charset=UTF-8
+
+csv: name=master.csv size=19 error=0 content=code,name|001,test
+POST field: hello
+
+--- [3] memory_limit exceeded (8M)  exit=255
+stdout:
+X-Powered-By: PHP/7.4.33
+Content-type: text/html; charset=UTF-8
+
+start
+
+stderr:
+error_log: [21-Dec-2026 04:00:54 UTC] PHP Fatal error:  Allowed memory size of 8388608 bytes exhausted (tried to allocate 102400 bytes) in D:\a\_temp\cgitest-vanilla-x64\oom.php on line 8
+
+shutdown function ran?: YES

@@ -1,0 +1,49 @@
+package: php-7.4.33-nts-Win32-vc15-x64.zip
+PHP 7.4.33 (cli) (built: Dec 21 2026 04:01:23) ( NTS Visual C++ 2017 x64 )
+Copyright (c) The PHP Group
+Zend Engine v3.4.0, Copyright (c) Zend Technologies
+PHP 7.4.33 (cgi-fcgi) (built: Dec 21 2026 04:01:22)
+Copyright (c) The PHP Group
+Zend Engine v3.4.0, Copyright (c) Zend Technologies
+--- loaded modules (with php.ini)
+[PHP Modules]
+bcmath
+calendar
+Core
+ctype
+curl
+date
+dom
+fileinfo
+filter
+gd
+hash
+iconv
+intl
+json
+libxml
+mbstring
+mysqlnd
+openssl
+pcre
+PDO
+PDO_ODBC
+Phar
+readline
+Reflection
+session
+SimpleXML
+soap
+SPL
+standard
+tokenizer
+xml
+xmlreader
+xmlwriter
+zip
+zlib
+
+[Zend Modules]
+
+intl ICU: 66.1
+OpenSSL: OpenSSL 1.1.1s  1 Nov 2022
